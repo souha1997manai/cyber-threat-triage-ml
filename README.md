@@ -1,7 +1,6 @@
 # cyber-threat-triage-ml
 # 🛡️ Cybersecurity Threat & SOC Triage Dashboard
 
-An end-to-end Machine Learning and Security Operations Center (SOC) triage web application built to classify cyber attack vectors and automate incident escalation priority from global threat telemetry (2015–2024).
 
 🔗 **Live Interactive App:** [Launch Dashboard on Streamlit](https://cyber-threat-triage-ml-9xvoyhaf64tczagakxhfnl.streamlit.app)
 

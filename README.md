@@ -64,10 +64,15 @@ cyber-threat-triage-ml/
    streamlit run app.py
    ```
 
----
-
 ## 🛠️ Tech Stack
 
 * **Language:** Python
 * **Machine Learning & Data:** Scikit-Learn, Pandas, NumPy, Joblib
 * **Visualization & Deployment:** Matplotlib, Seaborn, Streamlit Community Cloud
+---
+## screenshots 
+<img width="1357" height="496" alt="Capture d’écran 2026-12-23 003950" src="https://github.com/user-attachments/assets/f19807dd-2de7-44f6-ad59-03104b487582" />
+<img width="1330" height="485" alt="Capture d’écran 2026-12-23 004042" src="https://github.com/user-attachments/assets/2d362591-fa12-42df-8d53-6cae83667159" />
+<img width="1350" height="482" alt="Capture d’écran 2026-12-23 004106" src="https://github.com/user-attachments/assets/f294a27d-8243-45e3-ad08-ace4742411f4" />
+
+

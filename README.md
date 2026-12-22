@@ -42,7 +42,7 @@ cyber-threat-triage-ml/
 ├── app.py                                      # Streamlit web application & inference UI
 ├── cyber_threat_classifier.joblib              # Compressed dual-model artifact & scalers
 ├── Global_Cybersecurity_Threats_2015-2024.csv  # Raw incident dataset (3,000 records)
-├── Untitled.ipynb                              # Full EDA, feature engineering & model training notebook
+├── threat_triage_training.ipynb                # Full EDA, feature engineering & model training notebook
 ├── requirements.txt                            # Python dependencies for cloud deployment
 └── README.md                                   # Project documentation
 

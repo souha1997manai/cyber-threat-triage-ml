@@ -2,17 +2,20 @@
 # Cybersecurity Threat & SOC Triage
  **Live Interactive App:** [Launch Dashboard on Streamlit](https://cyber-threat-triage-ml-9xvoyhaf64tczagakxhfnl.streamlit.app)
 ---
-## 📌 Project Overview
+
+## Project Overview
 
 Security Operations Centers face high alert volumes and must rapidly determine both **what type of attack** is occurring and **how urgently** it requires Tier-3 incident response. Using a dataset of 3,000 global cybersecurity incidents, this project implements a leakage-free preprocessing pipeline, domain-specific feature engineering, and a dual-model inference engine deployed as an interactive Streamlit dashboard.
+
 ---
+
 ## 📊 Dataset Summary
 
 * **Source:** Global Cybersecurity Threats Dataset (2015–2024)
 * **Volume:** 3,000 incident records across 10 core attributes (0 missing values, 0 duplicates)
 * **Features:** `Country`, `Year`, `Attack Type`, `Target Industry`, `Financial Loss (in Million $)`, `Number of Affected Users`, `Attack Source`, `Security Vulnerability Type`, `Defense Mechanism Used`, and `Incident Resolution Time (Hours)`.
  ---
-## 🧠 Dual-Model Architecture
+##  Dual-Model Architecture
 
 The deployed artifact (`cyber_threat_classifier.joblib`) bundles two independent classification pipelines and their fitted `StandardScaler` and schema alignment encoders:
 1. **Experiment 1 — Attack Vector Classification**

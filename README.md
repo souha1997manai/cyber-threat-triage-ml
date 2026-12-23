@@ -88,5 +88,7 @@ difference between experiment 1 & experiment2
 
 the Web app
 <img width="1482" height="957" alt="image" src="https://github.com/user-attachments/assets/b018902c-ad0c-4680-b8d3-fff3cf57630f" />
-<img width="1257" height="922" alt="image" src="https://github.com/user-attachments/assets/35580aae-cb99-41f2-9280-f7bcb756489a" />
+with the information on the new attack input , the app ( thanks to the trained model) outputs the prediction classifying and rating it 
+<img width="1397" height="847" alt="image" src="https://github.com/user-attachments/assets/f3bcd846-89ab-48d4-b42e-1255b3ebf6d3" />
+
 

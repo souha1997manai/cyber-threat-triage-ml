@@ -86,3 +86,7 @@ difference between experiment 1 & experiment2
 <img width="1342" height="742" alt="Capture d’écran 2026-12-23 004234" src="https://github.com/user-attachments/assets/6e7c5a8b-5645-416c-a5fc-d0f6000cd0d1" />
 <img width="1335" height="766" alt="Capture d’écran 2026-12-23 004342" src="https://github.com/user-attachments/assets/f3aa6c0c-3d42-48a6-8281-b775d6cc6f9c" />
 
+the Web app
+<img width="1482" height="957" alt="image" src="https://github.com/user-attachments/assets/b018902c-ad0c-4680-b8d3-fff3cf57630f" />
+<img width="1257" height="922" alt="image" src="https://github.com/user-attachments/assets/35580aae-cb99-41f2-9280-f7bcb756489a" />
+
